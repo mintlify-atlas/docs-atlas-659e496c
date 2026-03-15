@@ -1,0 +1,97 @@
+{
+  "projectType": "saas",
+  "projectName": "Xtreme Fitness",
+  "projectDescription": "A full-stack fitness web application with public marketing pages, member workout management, and an admin dashboard for blog, message, and review management.",
+  "theme": "almond",
+  "primaryColor": "#E84C3D",
+  "lightColor": "#FF6B5B",
+  "darkColor": "#C0392B",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart"]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/public-pages",
+              "features/authentication",
+              "features/member-portal",
+              "features/admin-dashboard"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment",
+              "configuration/database"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Auth",
+            "pages": [
+              "api-reference/auth/login",
+              "api-reference/auth/token"
+            ]
+          },
+          {
+            "group": "Content",
+            "pages": [
+              "api-reference/blogs/list",
+              "api-reference/blogs/detail",
+              "api-reference/services/list",
+              "api-reference/reviews/list"
+            ]
+          },
+          {
+            "group": "Members",
+            "pages": [
+              "api-reference/users/profile",
+              "api-reference/workouts/list",
+              "api-reference/subscriptions/list"
+            ]
+          },
+          {
+            "group": "Admin",
+            "pages": [
+              "api-reference/messages/list",
+              "api-reference/employees/list",
+              "api-reference/exercises/list"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Public marketing pages (Home, About, Services, Trainers, Pricing, Blog, Contact)",
+    "Role-based authentication with JWT (admin, member, guest roles)",
+    "Admin dashboard with blog CMS, message inbox, and review management",
+    "Member portal for workout registration and personal profile",
+    "Rich text blog editor powered by Plate.js",
+    "REST API backend with Express and MongoDB"
+  ],
+  "publicApiSurface": [
+    "POST /auth/login",
+    "POST /auth/token",
+    "GET /blogs",
+    "GET /blogs/:id",
+    "GET /services",
+    "GET /employees",
+    "GET /reviews",
+    "GET /subscriptions",
+    "GET /workouts",
+    "GET /exercises",
+    "GET /users/:id",
+    "GET /messages"
+  ]
+}
